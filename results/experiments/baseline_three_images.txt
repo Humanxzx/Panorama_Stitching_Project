@@ -1,0 +1,19 @@
+Images loaded successfully!
+Number of images: 3
+Number of good matches: 135
+Homography estimated successfully!
+Image warping completed!
+Image blending completed!
+Panorama cropping completed!
+Number of good matches: 194
+Homography estimated successfully!
+Image warping completed!
+Image blending completed!
+Panorama cropping completed!
+
+--- Baseline Results ---
+Number of input images: 3
+Width: 684
+Height: 236
+Stitching time: 0.399 seconds
+Baseline location: C:\Projects\PanoramaProject\Working\results\baseline\set1_three_images_original.png

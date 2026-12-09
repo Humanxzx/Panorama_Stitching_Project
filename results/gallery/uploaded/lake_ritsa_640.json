@@ -1,0 +1,83 @@
+{
+  "input_images": 3,
+  "reference_image": 2,
+  "canvas_width": 1605,
+  "canvas_height": 667,
+  "output_width": 1565,
+  "output_height": 479,
+  "content_retention": 86.13345926431488,
+  "blending_bands": 3,
+  "invalid_pixels_remaining": 0,
+  "stage_times": {
+    "geometric_alignment": 0.13124570000218228,
+    "canvas_validation": 0.00033099999564001337,
+    "image_warping": 0.01206839999940712,
+    "seam_optimization": 12.438415099997655,
+    "multiband_blending": 0.1004795999979251,
+    "automatic_cropping": 0.5319861000025412
+  },
+  "status": "Success",
+  "keypoints_per_image": [
+    1988,
+    755,
+    1513
+  ],
+  "total_keypoints": 4256,
+  "image_pairs": [
+    {
+      "image_pair": "1-2",
+      "query_descriptors": 1988,
+      "good_matches": 189,
+      "inliers": 175,
+      "outliers": 14,
+      "inlier_ratio_percent": 92.5925925925926
+    },
+    {
+      "image_pair": "2-3",
+      "query_descriptors": 755,
+      "good_matches": 188,
+      "inliers": 163,
+      "outliers": 25,
+      "inlier_ratio_percent": 86.70212765957447
+    }
+  ],
+  "total_good_matches": 377,
+  "total_inliers": 338,
+  "total_outliers": 39,
+  "combined_inlier_ratio": 89.65517241379311,
+  "runtime_seconds": 13.214727899998252,
+  "filenames": [
+    "lake_01.jpg",
+    "lake_02.jpg",
+    "lake_03.jpg"
+  ],
+  "original_sizes": [
+    [
+      2048,
+      1536
+    ],
+    [
+      2048,
+      1536
+    ],
+    [
+      2048,
+      1536
+    ]
+  ],
+  "processing_sizes": [
+    [
+      640,
+      480
+    ],
+    [
+      640,
+      480
+    ],
+    [
+      640,
+      480
+    ]
+  ],
+  "max_processing_side": 640
+}

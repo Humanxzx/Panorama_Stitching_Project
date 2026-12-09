@@ -1,0 +1,52 @@
+Image 1 keypoints: 778
+Image 2 keypoints: 890
+
+Image 1 - Image 2
+Raw match candidates: 778
+Good matches: 135
+
+Homography: Image 1 -> Image 2
+RANSAC inliers: 115
+RANSAC outliers: 20
+Inlier ratio: 85.19%
+Reference image: 2
+Common coordinate transformations calculated!
+Canvas safety check passed: 483 x 281
+Canvas width: 482
+Canvas height: 280
+Horizontal translation: -0.0
+Vertical translation: 19.0
+Image 1 and mask warped successfully!
+Image 2 and mask warped successfully!
+Graph-cut seam optimization completed!
+Image 1 added to blender.
+Image 2 added to blender.
+Multi-band blending completed!
+Number of bands: 3
+Cropped width: 475
+Cropped height: 236
+Valid content retained: 94.01%
+Invalid pixels remaining: 0
+
+--- Two-Image Pipeline Results ---
+input_images: 2
+reference_image: 2
+canvas_width: 482
+canvas_height: 280
+output_width: 475
+output_height: 236
+content_retention: 94.01049965616141
+blending_bands: 3
+invalid_pixels_remaining: 0
+stage_times: {'geometric_alignment': 0.074114399998507, 'canvas_validation': 0.000569200001336867, 'image_warping': 0.0020452999997360166, 'seam_optimization': 0.491220500000054, 'multiband_blending': 0.014016699999046978, 'automatic_cropping': 0.12941760000103386}
+status: Success
+keypoints_per_image: [778, 890]
+total_keypoints: 1668
+image_pairs: [{'image_pair': '1-2', 'query_descriptors': 778, 'good_matches': 135, 'inliers': 115, 'outliers': 20, 'inlier_ratio_percent': 85.18518518518519}]
+total_good_matches: 135
+total_inliers: 115
+total_outliers: 20
+combined_inlier_ratio: 85.18518518518519
+runtime_seconds: 0.7114327000017511
+
+Two-image stitching test passed!

@@ -1,0 +1,36 @@
+Number of dataset folders: 5
+
+--- SET1 ---
+Number of images: 3
+a.jpg: 320 x 240
+b.jpg: 320 x 240
+c.jpg: 320 x 240
+
+
+--- SET2 ---
+Number of images: 3
+P1010371.JPG: 640 x 480
+P1010372.JPG: 640 x 480
+P1010373.JPG: 640 x 480
+
+
+--- SET3 ---
+Number of images: 2
+P1010378.JPG: 3648 x 2736
+P1010379.JPG: 3648 x 2736
+
+
+--- SET4 ---
+Number of images: 3
+P1011069.JPG: 3648 x 2736
+P1011070.JPG: 3648 x 2736
+P1011071.JPG: 3648 x 2736
+
+
+--- SET5 ---
+Number of images: 2
+P1011370.JPG: 3648 x 2736
+P1011371.JPG: 3648 x 2736
+
+
+Dataset inspection completed!

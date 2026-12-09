@@ -1,0 +1,254 @@
+
+=======================================================
+EVALUATING: SET1
+=======================================================
+Image 1 keypoints: 778
+Image 2 keypoints: 890
+Image 3 keypoints: 914
+
+Image 1 - Image 2
+Raw match candidates: 778
+Good matches: 135
+
+Image 2 - Image 3
+Raw match candidates: 890
+Good matches: 231
+
+Homography: Image 1 -> Image 2
+RANSAC inliers: 115
+RANSAC outliers: 20
+Inlier ratio: 85.19%
+
+Homography: Image 2 -> Image 3
+RANSAC inliers: 209
+RANSAC outliers: 22
+Inlier ratio: 90.48%
+Reference image: 2
+Common coordinate transformations calculated!
+Canvas safety check passed: 630 x 306
+Canvas width: 629
+Canvas height: 306
+Horizontal translation: 147.0
+Vertical translation: 19.0
+Image 1 and mask warped successfully!
+Image 2 and mask warped successfully!
+Image 3 and mask warped successfully!
+Graph-cut seam optimization completed!
+Image 1 added to blender.
+Image 2 added to blender.
+Image 3 added to blender.
+Multi-band blending completed!
+Number of bands: 3
+Cropped width: 610
+Cropped height: 240
+Valid content retained: 90.94%
+Invalid pixels remaining: 0
+
+--- Evaluation Summary ---
+Good matches: 366
+Inliers: 324
+Outliers: 42
+Inlier ratio: 88.52%
+Content retained: 90.94%
+Runtime: 1.3374 seconds
+Status: Success
+
+
+=======================================================
+EVALUATING: SET2
+=======================================================
+Image 1 keypoints: 454
+Image 2 keypoints: 451
+Image 3 keypoints: 458
+
+Image 1 - Image 2
+Raw match candidates: 454
+Good matches: 219
+
+Image 2 - Image 3
+Raw match candidates: 451
+Good matches: 175
+
+Homography: Image 1 -> Image 2
+RANSAC inliers: 166
+RANSAC outliers: 53
+Inlier ratio: 75.80%
+
+Homography: Image 2 -> Image 3
+RANSAC inliers: 126
+RANSAC outliers: 49
+Inlier ratio: 72.00%
+Reference image: 2
+Common coordinate transformations calculated!
+Canvas safety check passed: 715 x 622
+Canvas width: 715
+Canvas height: 622
+Horizontal translation: 68.0
+Vertical translation: 113.0
+Image 1 and mask warped successfully!
+Image 2 and mask warped successfully!
+Image 3 and mask warped successfully!
+Graph-cut seam optimization completed!
+Image 1 added to blender.
+Image 2 added to blender.
+Image 3 added to blender.
+Multi-band blending completed!
+Number of bands: 3
+Cropped width: 635
+Cropped height: 493
+Valid content retained: 84.42%
+Invalid pixels remaining: 0
+
+--- Evaluation Summary ---
+Good matches: 394
+Inliers: 292
+Outliers: 102
+Inlier ratio: 74.11%
+Content retained: 84.42%
+Runtime: 9.8852 seconds
+Status: Success
+
+
+=======================================================
+EVALUATING: SET3
+=======================================================
+Image 1 keypoints: 469
+Image 2 keypoints: 374
+
+Image 1 - Image 2
+Raw match candidates: 469
+Good matches: 193
+
+Homography: Image 1 -> Image 2
+RANSAC inliers: 153
+RANSAC outliers: 40
+Inlier ratio: 79.27%
+Reference image: 2
+Common coordinate transformations calculated!
+Canvas safety check passed: 674 x 567
+Canvas width: 674
+Canvas height: 567
+Horizontal translation: 34.0
+Vertical translation: -0.0
+Image 1 and mask warped successfully!
+Image 2 and mask warped successfully!
+Graph-cut seam optimization completed!
+Image 1 added to blender.
+Image 2 added to blender.
+Multi-band blending completed!
+Number of bands: 3
+Cropped width: 619
+Cropped height: 535
+Valid content retained: 91.15%
+Invalid pixels remaining: 0
+
+--- Evaluation Summary ---
+Good matches: 193
+Inliers: 153
+Outliers: 40
+Inlier ratio: 79.27%
+Content retained: 91.15%
+Runtime: 3.2306 seconds
+Status: Success
+
+
+=======================================================
+EVALUATING: SET4
+=======================================================
+Image 1 keypoints: 934
+Image 2 keypoints: 891
+Image 3 keypoints: 1044
+
+Image 1 - Image 2
+Raw match candidates: 934
+Good matches: 209
+
+Image 2 - Image 3
+Raw match candidates: 891
+Good matches: 222
+
+Homography: Image 1 -> Image 2
+RANSAC inliers: 132
+RANSAC outliers: 77
+Inlier ratio: 63.16%
+
+Homography: Image 2 -> Image 3
+RANSAC inliers: 156
+RANSAC outliers: 66
+Inlier ratio: 70.27%
+Reference image: 2
+Common coordinate transformations calculated!
+Canvas safety check passed: 1366 x 890
+Canvas width: 1365
+Canvas height: 890
+Horizontal translation: 396.0
+Vertical translation: 125.0
+Image 1 and mask warped successfully!
+Image 2 and mask warped successfully!
+Image 3 and mask warped successfully!
+Graph-cut seam optimization completed!
+Image 1 added to blender.
+Image 2 added to blender.
+Image 3 added to blender.
+Multi-band blending completed!
+Number of bands: 3
+Cropped width: 1159
+Cropped height: 366
+Valid content retained: 54.76%
+Invalid pixels remaining: 0
+
+--- Evaluation Summary ---
+Good matches: 431
+Inliers: 288
+Outliers: 143
+Inlier ratio: 66.82%
+Content retained: 54.76%
+Runtime: 12.9255 seconds
+Status: Success
+
+
+=======================================================
+EVALUATING: SET5
+=======================================================
+Image 1 keypoints: 387
+Image 2 keypoints: 456
+
+Image 1 - Image 2
+Raw match candidates: 387
+Good matches: 148
+
+Homography: Image 1 -> Image 2
+RANSAC inliers: 132
+RANSAC outliers: 16
+Inlier ratio: 89.19%
+Reference image: 2
+Common coordinate transformations calculated!
+Canvas safety check passed: 753 x 586
+Canvas width: 753
+Canvas height: 586
+Horizontal translation: 110.0
+Vertical translation: 80.0
+Image 1 and mask warped successfully!
+Image 2 and mask warped successfully!
+Graph-cut seam optimization completed!
+Image 1 added to blender.
+Image 2 added to blender.
+Multi-band blending completed!
+Number of bands: 3
+Cropped width: 661
+Cropped height: 480
+Valid content retained: 86.00%
+Invalid pixels remaining: 0
+
+--- Evaluation Summary ---
+Good matches: 148
+Inliers: 132
+Outliers: 16
+Inlier ratio: 89.19%
+Content retained: 86.00%
+Runtime: 3.9378 seconds
+Status: Success
+
+
+All dataset evaluations completed!
+Results saved to: results\evaluation\controlled_resolution

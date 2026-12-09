@@ -1,0 +1,104 @@
+[
+    {
+        "experiment": "original_pair",
+        "input_sizes": [
+            [
+                320,
+                240
+            ],
+            [
+                320,
+                240
+            ]
+        ],
+        "input_images": 2,
+        "reference_image": 2,
+        "canvas_width": 482,
+        "canvas_height": 280,
+        "output_width": 475,
+        "output_height": 236,
+        "content_retention": 94.01049965616141,
+        "blending_bands": 3,
+        "invalid_pixels_remaining": 0,
+        "stage_times": {
+            "geometric_alignment": 0.09426859999803128,
+            "canvas_validation": 0.0008261999973910861,
+            "image_warping": 0.006138400000054389,
+            "seam_optimization": 0.8407252000033623,
+            "multiband_blending": 0.0907290000031935,
+            "automatic_cropping": 0.08330059999570949
+        },
+        "status": "Success",
+        "keypoints_per_image": [
+            778,
+            890
+        ],
+        "total_keypoints": 1668,
+        "image_pairs": [
+            {
+                "image_pair": "1-2",
+                "query_descriptors": 778,
+                "good_matches": 135,
+                "inliers": 115,
+                "outliers": 20,
+                "inlier_ratio_percent": 85.18518518518519
+            }
+        ],
+        "total_good_matches": 135,
+        "total_inliers": 115,
+        "total_outliers": 20,
+        "combined_inlier_ratio": 85.18518518518519,
+        "runtime_seconds": 1.116018200002145
+    },
+    {
+        "experiment": "relative_scale_075",
+        "input_sizes": [
+            [
+                320,
+                240
+            ],
+            [
+                240,
+                180
+            ]
+        ],
+        "input_images": 2,
+        "reference_image": 2,
+        "canvas_width": 372,
+        "canvas_height": 217,
+        "output_width": 359,
+        "output_height": 176,
+        "content_retention": 91.79184705232879,
+        "blending_bands": 3,
+        "invalid_pixels_remaining": 0,
+        "stage_times": {
+            "geometric_alignment": 0.0697883000029833,
+            "canvas_validation": 0.00011850000009872019,
+            "image_warping": 0.0017608999987714924,
+            "seam_optimization": 0.10665150000568246,
+            "multiband_blending": 0.0072580000050948,
+            "automatic_cropping": 0.052050500002224
+        },
+        "status": "Success",
+        "keypoints_per_image": [
+            778,
+            581
+        ],
+        "total_keypoints": 1359,
+        "image_pairs": [
+            {
+                "image_pair": "1-2",
+                "query_descriptors": 778,
+                "good_matches": 86,
+                "inliers": 80,
+                "outliers": 6,
+                "inlier_ratio_percent": 93.02325581395348
+            }
+        ],
+        "total_good_matches": 86,
+        "total_inliers": 80,
+        "total_outliers": 6,
+        "combined_inlier_ratio": 93.02325581395348,
+        "runtime_seconds": 0.23816100000112783
+    }
+]

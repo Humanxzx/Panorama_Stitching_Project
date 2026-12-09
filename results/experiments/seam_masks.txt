@@ -1,0 +1,16 @@
+Graph-cut seam optimization completed!
+Seam optimization time: 1.1372 seconds
+
+Image 1
+Original valid pixels: 85602
+After seam optimization: 53737
+
+Image 2
+Original valid pixels: 76800
+After seam optimization: 25823
+
+Image 3
+Original valid pixels: 94485
+After seam optimization: 81424
+
+Seam mask verification passed!

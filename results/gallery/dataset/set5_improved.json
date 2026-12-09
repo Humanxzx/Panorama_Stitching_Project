@@ -1,0 +1,67 @@
+{
+  "dataset": "set5",
+  "input_images": 2,
+  "filenames": [
+    "P1011370.JPG",
+    "P1011371.JPG"
+  ],
+  "max_processing_side": 640,
+  "reference_image": 2,
+  "canvas_width": 753,
+  "canvas_height": 586,
+  "output_width": 661,
+  "output_height": 480,
+  "content_retention": 85.99562541164227,
+  "blending_bands": 3,
+  "invalid_pixels_remaining": 0,
+  "stage_times": {
+    "geometric_alignment": 0.08399640500010719,
+    "canvas_validation": 0.00028035200011800043,
+    "image_warping": 0.007539874000030977,
+    "seam_optimization": 2.5815803069999674,
+    "multiband_blending": 0.01493585299976985,
+    "automatic_cropping": 0.1958381840004222
+  },
+  "status": "Success",
+  "keypoints_per_image": [
+    387,
+    456
+  ],
+  "total_keypoints": 843,
+  "image_pairs": [
+    {
+      "image_pair": "1-2",
+      "query_descriptors": 387,
+      "good_matches": 148,
+      "inliers": 132,
+      "outliers": 16,
+      "inlier_ratio_percent": 89.1891891891892
+    }
+  ],
+  "total_good_matches": 148,
+  "total_inliers": 132,
+  "total_outliers": 16,
+  "combined_inlier_ratio": 89.1891891891892,
+  "runtime_seconds": 2.8843275330000324,
+  "original_sizes": [
+    [
+      3648,
+      2736
+    ],
+    [
+      3648,
+      2736
+    ]
+  ],
+  "processing_sizes": [
+    [
+      640,
+      480
+    ],
+    [
+      640,
+      480
+    ]
+  ],
+  "output_file": "results/reproduced/640px/set5_improved.png"
+}

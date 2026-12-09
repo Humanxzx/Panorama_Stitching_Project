@@ -1,0 +1,17 @@
+
+Image 1 - Image 2
+Raw match candidates: 778
+Good matches: 135
+
+Image 2 - Image 3
+Raw match candidates: 890
+Good matches: 231
+RANSAC inliers: 115
+RANSAC outliers: 20
+Inlier ratio: 85.19%
+
+RANSAC inliers: 209
+RANSAC outliers: 22
+Inlier ratio: 90.48%
+
+RANSAC visualizations saved!

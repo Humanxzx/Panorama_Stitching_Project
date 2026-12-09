@@ -1,0 +1,66 @@
+Images loaded successfully!
+Number of images: 3
+Image 1 keypoints: 778
+Image 2 keypoints: 890
+Image 3 keypoints: 914
+
+Image 1 - Image 2
+Raw match candidates: 778
+Good matches: 135
+
+Image 2 - Image 3
+Raw match candidates: 890
+Good matches: 231
+
+Homography: Image 1 -> Image 2
+RANSAC inliers: 115
+RANSAC outliers: 20
+Inlier ratio: 85.19%
+
+Homography: Image 2 -> Image 3
+RANSAC inliers: 209
+RANSAC outliers: 22
+Inlier ratio: 90.48%
+Reference image: 2
+Common coordinate transformations calculated!
+Canvas safety check passed: 630 x 306
+Canvas width: 629
+Canvas height: 306
+Horizontal translation: 147.0
+Vertical translation: 19.0
+Image 1 and mask warped successfully!
+Image 2 and mask warped successfully!
+Image 3 and mask warped successfully!
+Graph-cut seam optimization completed!
+Image 1 added to blender.
+Image 2 added to blender.
+Image 3 added to blender.
+Multi-band blending completed!
+Number of bands: 3
+Cropped width: 610
+Cropped height: 240
+Valid content retained: 90.94%
+Invalid pixels remaining: 0
+
+--- Complete Pipeline Results ---
+input_images: 3
+reference_image: 2
+canvas_width: 629
+canvas_height: 306
+output_width: 610
+output_height: 240
+content_retention: 90.9407
+blending_bands: 3
+invalid_pixels_remaining: 0
+stage_times: {'geometric_alignment': 0.0941211999997904, 'canvas_validation': 0.00021159999960218556, 'image_warping': 0.004981599999155151, 'seam_optimization': 0.999279600000591, 'multiband_blending': 0.017941599999176105, 'automatic_cropping': 0.14078479999807314}
+status: Success
+keypoints_per_image: [778, 890, 914]
+total_keypoints: 2582
+image_pairs: [{'image_pair': '1-2', 'query_descriptors': 778, 'good_matches': 135, 'inliers': 115, 'outliers': 20, 'inlier_ratio_percent': 85.18518518518519}, {'image_pair': '2-3', 'query_descriptors': 890, 'good_matches': 231, 'inliers': 209, 'outliers': 22, 'inlier_ratio_percent': 90.47619047619048}]
+total_good_matches: 366
+total_inliers: 324
+total_outliers: 42
+combined_inlier_ratio: 88.5246
+runtime_seconds: 1.2574
+
+Complete improved pipeline test passed!

@@ -1,0 +1,12 @@
+--- Overall Evaluation Results ---
+
+set1 | Images: 3 | Matches: 366 | Inlier ratio: 88.52 | Runtime: 1.3374 | Status: Success
+set2 | Images: 3 | Matches: 394 | Inlier ratio: 74.11 | Runtime: 9.8852 | Status: Success
+set3 | Images: 2 | Matches: 193 | Inlier ratio: 79.27 | Runtime: 3.2306 | Status: Success
+set4 | Images: 3 | Matches: 431 | Inlier ratio: 66.82 | Runtime: 12.9255 | Status: Success
+set5 | Images: 2 | Matches: 148 | Inlier ratio: 89.19 | Runtime: 3.9378 | Status: Success
+
+Successful evaluations: 5/5
+Execution success rate: 100.00%
+
+Evaluation summary saved!

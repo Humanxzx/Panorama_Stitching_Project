@@ -1,0 +1,26 @@
+
+--- Single input image ---
+Input rejected: At least two images are required.
+
+--- Featureless image ---
+Image 1 keypoints: 778
+Image 2 keypoints: 0
+Input rejected: Image 1 - Image 2: Insufficient descriptors.
+
+--- Unrelated scenes ---
+Image 1 keypoints: 778
+Image 2 keypoints: 454
+
+Image 1 - Image 2
+Raw match candidates: 778
+Good matches: 8
+
+Homography: Image 1 -> Image 2
+RANSAC inliers: 4
+RANSAC outliers: 4
+Inlier ratio: 50.00%
+Reference image: 2
+Common coordinate transformations calculated!
+Input rejected: Image 1: Unstable perspective transformation.
+
+Failure-case evaluation completed!

@@ -1,0 +1,10 @@
+Cropped width: 610
+Cropped height: 240
+Valid content retained: 90.94%
+Invalid pixels remaining: 0
+
+--- Cropping Results ---
+Original dimensions: 629 x 306
+Crop rectangle: (12, 15, 610, 240)
+Cropping time: 0.1525 seconds
+Automatic cropping test passed!

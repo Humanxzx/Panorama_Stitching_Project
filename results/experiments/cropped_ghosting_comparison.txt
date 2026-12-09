@@ -1,0 +1,2 @@
+All methods use the same cropping region.
+Cropped comparison test passed!

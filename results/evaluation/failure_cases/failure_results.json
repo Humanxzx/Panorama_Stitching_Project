@@ -1,0 +1,17 @@
+[
+  {
+    "test_case": "Single input image",
+    "status": "Rejected",
+    "reason": "At least two images are required."
+  },
+  {
+    "test_case": "Featureless image",
+    "status": "Rejected",
+    "reason": "Image 1 - Image 2: No feature descriptors found."
+  },
+  {
+    "test_case": "Unrelated scenes",
+    "status": "Rejected",
+    "reason": "Image 1: Unstable perspective transformation."
+  }
+]

@@ -1,0 +1,1 @@
+Original laptop rendered plots and logs extracted from the saved notebook; not raw image files. Independent verification is in ../evaluation and ../gallery/dataset. New notebook runs are separate. Do not mix runtimes across computers.

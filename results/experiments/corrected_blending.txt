@@ -1,0 +1,14 @@
+Canvas width: 629
+Canvas height: 306
+Horizontal translation: 147.0
+Vertical translation: 19.0
+Image 1 and mask warped successfully!
+Image 2 and mask warped successfully!
+Image 3 and mask warped successfully!
+Image 1 added to blender.
+Image 2 added to blender.
+Image 3 added to blender.
+Multi-band blending completed!
+Number of bands: 3
+
+Corrected blending integration test passed!

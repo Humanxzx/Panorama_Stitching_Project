@@ -1,0 +1,92 @@
+
+--- SET 3: Maximum side 640 ---
+Image 1 keypoints: 469
+Image 2 keypoints: 374
+
+Image 1 - Image 2
+Raw match candidates: 469
+Good matches: 193
+
+Homography: Image 1 -> Image 2
+RANSAC inliers: 153
+RANSAC outliers: 40
+Inlier ratio: 79.27%
+Reference image: 2
+Common coordinate transformations calculated!
+Canvas safety check passed: 674 x 567
+Canvas width: 674
+Canvas height: 567
+Horizontal translation: 34.0
+Vertical translation: -0.0
+Image 1 and mask warped successfully!
+Image 2 and mask warped successfully!
+Graph-cut seam optimization completed!
+Image 1 added to blender.
+Image 2 added to blender.
+Multi-band blending completed!
+Number of bands: 3
+Cropped width: 619
+Cropped height: 535
+Valid content retained: 91.15%
+Invalid pixels remaining: 0
+
+
+--- SET 3: Maximum side 1280 ---
+Image 1 keypoints: 563
+Image 2 keypoints: 414
+
+Image 1 - Image 2
+Raw match candidates: 563
+Good matches: 178
+
+Homography: Image 1 -> Image 2
+RANSAC inliers: 97
+RANSAC outliers: 81
+Inlier ratio: 54.49%
+Reference image: 2
+Common coordinate transformations calculated!
+Canvas safety check passed: 1352 x 1139
+Canvas width: 1352
+Canvas height: 1139
+Horizontal translation: 72.0
+Vertical translation: -0.0
+Image 1 and mask warped successfully!
+Image 2 and mask warped successfully!
+Graph-cut seam optimization completed!
+Image 1 added to blender.
+Image 2 added to blender.
+Multi-band blending completed!
+Number of bands: 3
+Cropped width: 1242
+Cropped height: 1053
+Valid content retained: 90.75%
+Invalid pixels remaining: 0
+
+
+--- RESOLUTION COMPARISON ---
+
+Maximum side: 640
+Status: Success
+processing_sizes: [[640, 480], [640, 480]]
+total_keypoints: 843
+total_good_matches: 193
+combined_inlier_ratio: 79.27461139896373
+output_width: 619
+output_height: 535
+content_retention: 91.14967521743918
+runtime_seconds: 3.404027500000666
+stage_times: {'geometric_alignment': 0.11839349999718252, 'canvas_validation': 0.0003972000013163779, 'image_warping': 0.004421300000103656, 'seam_optimization': 2.9296095999998215, 'multiband_blending': 0.027390499999455642, 'automatic_cropping': 0.3237491999971098}
+
+Maximum side: 1280
+Status: Success
+processing_sizes: [[1280, 960], [1280, 960]]
+total_keypoints: 977
+total_good_matches: 178
+combined_inlier_ratio: 54.49438202247191
+output_width: 1242
+output_height: 1053
+content_retention: 90.75356296761998
+runtime_seconds: 36.20040430000154
+stage_times: {'geometric_alignment': 0.3307612999997218, 'canvas_validation': 0.00040609999996377155, 'image_warping': 0.012945300000865245, 'seam_optimization': 34.4368452000017, 'multiband_blending': 0.07464009999966947, 'automatic_cropping': 1.3446076000000176}
+
+Resolution evaluation completed!

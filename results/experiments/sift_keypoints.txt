@@ -1,0 +1,5 @@
+Image 1 keypoints: 778
+Image 2 keypoints: 890
+Image 3 keypoints: 914
+
+Keypoint visualizations saved!

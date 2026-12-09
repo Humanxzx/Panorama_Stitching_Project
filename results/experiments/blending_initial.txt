@@ -1,0 +1,12 @@
+Image 1 added to blender.
+Image 2 added to blender.
+Image 3 added to blender.
+Multi-band blending completed!
+Number of bands: 5
+
+--- Blending Comparison ---
+Average blending: 0.0523 seconds
+Multi-band blending: 12.0432 seconds
+Output shape: (306, 629, 3)
+Both methods cover the same valid region.
+Blending comparison test passed!
