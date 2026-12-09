@@ -1,0 +1,5 @@
+opencv-python>=4.13,<6
+numpy>=2.3,<3
+Pillow>=11,<15
+matplotlib
+ipykernel
