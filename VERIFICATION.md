@@ -23,5 +23,17 @@ Panorama Studio, using the existing Windows project environment: screenshots sup
 - Set 1, 640 px cap: 2,582 keypoints, 366 good matches, 324 inliers, 88.52% inlier ratio, 610 × 240 output, 90.94% retention, 1.48 s. Saved as set1_test.png and reopened in the dataset gallery.
 - Uploaded Set 3 pair (P1010378.JPG, P1010379.JPG), 1280 px cap: 977 keypoints, 178 good matches, 97 inliers, 54.49% inlier ratio, 1242 × 1053 output, 90.75% retention, 41.82 s. The screenshot shows successful saving as uploaded_high_resolution_test.png and preview in the separate uploaded gallery.
 - These were known dataset photos selected manually through the uploaded-file workflow, not an independent unseen-scene test. The original Windows notebook timing results remain separate.
-- Screenshots are in results/windows_verification. The local PNG/JSON files from the two GUI smoke tests were not uploaded; the final package retains the reference gallery and higher-resolution evaluation instead.
+- Windows screenshots are retained in the complete course submission ZIP; they are omitted from this package to avoid exposing local file paths. The local PNG/JSON files from the two GUI smoke tests were not uploaded; the final package retains the reference gallery and higher-resolution evaluation instead.
 - This archive contains the organized 50-cell notebook and the exact replacement interface used for the Windows checks; the stitching engine is unchanged. The archive itself is a private handoff candidate; verify setup on the teammate's computer. Public dataset and derived-image redistribution rights remain unconfirmed.
+
+## Supplementary Windows tests
+
+- Relative-scale control: 115/135 inliers (85.19%), 475 × 236, 94.01% retention, 1.1160 s. Second image resized from 320 × 240 to 240 × 180: 80/86 inliers (93.02%), 359 × 176, 91.79% retention, 0.2382 s. Both succeeded. Original PNG and JSON records preserved.
+- Lake Ritsa uploaded three-image sequence, 640 px: 4256 keypoints, 377 good matches, 338 inliers (89.66%), 1565 × 479, 86.13% retention, 13.2147 s. Original JSON retained. Received WebP output converted to PNG; original input JPEGs are not present in this copy. Download them for exact-input reproduction.
+- Three-image 1280 canvas request (3279 × 1346) rejected by configured safety guard. Two-image 1280 also reported unsuccessful; exact error not supplied.
+- New supplementary script and notebook cell reproduce the test design without changing the production engine. See `results/supplementary/README.md`.
+
+## Final packaging checks
+- Python source files compiled successfully. The new supplementary scale runner reproduced 115/135 and 80/86 inliers in the independent Python 3.13 / OpenCV 4.13 environment.
+- A separate smoke test using the received Lake Ritsa image copies (not the original JPEGs) succeeded; output 1508 × 479, 373/391 inliers. These are not the recorded Windows results in the report/presentation. The original JSON remains authoritative.
+- The public notebook was tested with the supplied dataset restored. Default cells through the new scale test passed; the five-set evaluation began and Sets 1–3 completed, but the session execution limit interrupted the full rerun. The earlier complete five-set and Windows checks are documented above. The new packaging does not alter the production engine or GUI.

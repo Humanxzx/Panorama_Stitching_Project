@@ -1,10 +1,10 @@
 # Panoramic Image Stitcher
 
-Computer Vision final project. Classical feature-based stitching using Python and OpenCV. The Panorama Studio desktop application uses the same consolidated engine as the command-line and evaluation scripts. The clean notebook reproduces key experiments; original files remain local backups.
+Computer Vision final project. Classical feature-based stitching using Python and OpenCV. The Panorama Studio desktop application uses the same consolidated engine as the command-line and evaluation scripts. The organized notebook reproduces key experiments; original files remain local backups.
 
 ## Setup (Windows)
 
-Extract the ZIP once. Open that folder in VS Code, then open a Command Prompt terminal. Python 3.13 or 3.14 with Tkinter is recommended. On the original development laptop, reuse the existing panorama environment with `C:\Projects\PanoramaProject\Working\.venv\Scripts\python.exe app.py` from this project folder. On another computer, create its own environment instead. Do not copy a virtual environment between computers. Otherwise:
+Clone the repository or extract the project ZIP once. Open the project root in VS Code, then open a Command Prompt terminal. Python 3.13 or 3.14 with Tkinter is recommended. Create a local virtual environment; do not copy a virtual environment between computers:
 
 ```bat
 py -3.14 -m venv .venv
@@ -55,10 +55,29 @@ OpenCV supplies the individual computer vision operations including its detailed
 
 ## Dataset / academic integrity
 
-The five-set archive was supplied by the teammate and is described as SVA. Likely academic source: W. Y. Lin, S. Liu, Y. Matsushita, T.-T. Ng and L.-F. Cheong, “Smoothly Varying Affine Stitching,” IEEE CVPR 2011, pp. 345–352, DOI: 10.1109/CVPR.2011.5995314. Collection/index: https://github.com/visionxiang/Image-Stitching-Dataset . Original archive identity and redistribution permission are not independently verified in this package. The included dataset, image outputs are for the team's private review only; do not make them publicly available without confirming rights. See `dataset/README.md`.
+The five-set archive was supplied by the teammate and is described as SVA. Likely academic source: W. Y. Lin, S. Liu, Y. Matsushita, T.-T. Ng and L.-F. Cheong, “Smoothly Varying Affine Stitching,” IEEE CVPR 2011, pp. 345–352, DOI: 10.1109/CVPR.2011.5995314. Collection/index: https://github.com/visionxiang/Image-Stitching-Dataset . Original archive identity and redistribution permission are not independently verified in this package. This image-inclusive package contains the supplied dataset and image outputs for convenient course evaluation. Before publishing it publicly, confirm redistribution rights for the third-party images and their derivatives. See `dataset/README.md`.
 
 Method references: D. G. Lowe, “Distinctive Image Features from Scale-Invariant Keypoints,” IJCV 60, 2004, 91–110; M. A. Fischler and R. C. Bolles, “Random Sample Consensus,” CACM 24(6), 1981, 381–395; P. J. Burt and E. H. Adelson, “A Multiresolution Spline with Application to Image Mosaics,” ACM TOG 2(4), 1983, 217–236. OpenCV documentation: https://docs.opencv.org/ . Team members should review, understand, and accurately document their own contributions and any assistance according to course policy.
 
 ## Verification status
 
 The consolidated engine was independently run on all five sets at the 640-pixel cap, Set 3 at 1280 pixels, and three invalid-input tests. Desktop callbacks were tested for generation, saving, and separate gallery entries using a Linux virtual display. The uploaded-file workflow was tested using local image paths supplied to the callback, not a manual Windows file chooser. The redesigned Panorama Studio interface was subsequently verified on Windows using Set 1 and an uploaded pair from Set 3 at 1280 px, including both save and gallery workflows. See `VERIFICATION.md`.
+
+## Supplementary experiments (final submission)
+
+From the project root, run:
+
+```bat
+.venv\Scripts\python.exe supplementary.py scale
+.venv\Scripts\python.exe supplementary.py lake
+```
+
+The second command requires the three original JPEGs at the paths in `dataset/README.md`. This package includes received WebP copies and compatible PNG conversions instead; for a visual reproduction with those copies, use:
+
+```bat
+.venv\Scripts\python.exe supplementary.py lake --images dataset/additional_examples/lake_ritsa/lake_01_received.png dataset/additional_examples/lake_ritsa/lake_02_received.png dataset/additional_examples/lake_ritsa/lake_03_received.png
+```
+
+Use original JPEGs to reproduce the recorded Lake Ritsa metrics. `--max-side 1280` is optional and may stop at the safety check. The scale and outdoor reruns go to `results/reruns/supplementary/`, not the original evidence. For all method figures, open the notebook using the installed environment and run cells in order from the project root. Set `RUN_HIGHER_RESOLUTION=True` only for the optional slower test. The supplementary scale cell uses the same engine. The original Windows experiments and independent verification runs are stored separately.
+
+Final recorded Windows results: all five supplied sets produced panoramas; relative-scale test succeeded (80/86 inliers at 75%); Lake Ritsa three-image test succeeded at 640 px (1565 × 479; 338/377 inliers). Full-resolution processing is not claimed.
